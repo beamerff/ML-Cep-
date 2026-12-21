@@ -1,0 +1,12 @@
+name: pulse-ecg-lab
+services:
+  dashboard:
+    image: pulse-ecg:1.0
+    build: .
+    init: true
+    ports:
+      - "127.0.0.1:${ECG_PORT:-8518}:8501"
+    volumes:
+      - experiments:/opt/ecg/dashboard/runs
+volumes:
+  experiments:
