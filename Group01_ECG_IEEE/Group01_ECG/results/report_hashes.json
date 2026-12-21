@@ -1,0 +1,23 @@
+{
+  "report.docx": "37f5ee2b6b69d2d91ea6cdb987e983dd1300e3b12327636221ab8a40e4e58451",
+  "report.pdf": "a8db2da4ed299e545bf9591822bd1947e0f8423c460e5b7586b80f71c91fb4d1",
+  "results/by_symbol.csv": "20ef90f95931b054e378e1a04a77ac0d55617ae2d9f8181611d991b1c00f26c7",
+  "results/controls.csv": "d4eca4419d8fde7859b1c7d136ddd4933079e22b347ee882b365962695f5532b",
+  "results/folds.csv": "c694f3bc0c32916b6a08a44e98889e973de00a2ab8cdfdce4a88b0bb01cbcbb6",
+  "results/importance.csv": "eacecf64de702667141637fe0acd0f64b4f31d19c595061ba55a5f3d2873546e",
+  "results/patients.csv": "2e19d2ee339a782e1999e20a02e7318b525d49dafe214cc7d4234d02646245b2",
+  "results/permutations.csv": "1eb5c25bddd3b7339df57ca1e052608e51ff768e94fc22064a7b3aba742ec0b4",
+  "results/perturb.csv": "2f35186a41ebfd0dae4837a8f8eb5c76f592d52bbf59a11ecea76f684d48248c",
+  "results/pooled.csv": "eaf1a984527668f76cd94376b2a23f7bf25427752bcb2b485fcf2e9d1b15b54c",
+  "results/search.csv": "8ed9b05852920ebd97ac465485c8c5e792284ffad266663162098f5cc3ac7919",
+  "results/sensitivity.csv": "3c4fbf084b463345fc72db7b45420f127e2edbc6921b3857148a243ecc58b80c",
+  "results/single.csv": "6a208e607a59c72edb18263d80e1b4cd8cef0a5109d04f6d8db164571a059b8a",
+  "results/splits.csv": "51bdf7df42e59ef71b33cf03f5df854483b43d01c625cd5fab2b7c7b0fae186d",
+  "results/beats.csv.gz": "aac1c4cb0b8f437b49d49cc988befa8c63424177c4c909f37184c20e05545c63",
+  "results/scores.csv.gz": "c68c3a1c69d649935d57c98667f13cc2b40a83e652f861db8b91eeea2c970313",
+  "results/confusion_matrix.png": "b5e3cc89d59b656666f176ad4fbcaad417f436a2acfcc36412e368c46b739cfc",
+  "results/diagram.png": "d1b99b5e6edf4b7add3c67276051e1be0ec704b07290111313d8a7f690776b18",
+  "src/refs.json": "d8950f0da9ae0b52e8cbe8d545be217c6b11e2dd77c02b9d1308e51ed24741d8",
+  "latex/main.tex": "ac358d82be8cbd5951c69c7e6e1b5f1201f07bb12f5cc07d0056c058e1c23a31",
+  "latex/IEEEtran.cls": "da751920a317ed318b7b5cd7fa585a6cc7d28502d457856382e9be24b10a3bd7"
+}
